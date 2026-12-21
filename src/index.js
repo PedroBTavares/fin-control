@@ -1,0 +1,1 @@
+console.log("FinControl v1.0.0");
