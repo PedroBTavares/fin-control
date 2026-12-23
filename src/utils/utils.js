@@ -16,8 +16,8 @@ export function validateType(variable, type, variableName){
     }
 }
 
-export function validateClass(instance, validatorClass, className){
+export function validateClass(instance, validatorClass){
     if(!(instance instanceof validatorClass)){
-        throw new TypeError("The instance needs to be class " + className + ".");
+        throw new TypeError("The instance needs to be class " + validatorClass.name + ".");
     }
 }
