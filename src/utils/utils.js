@@ -8,10 +8,16 @@ export function validateType(variable, type, variableName){
     }, 0);
     
     if(correspondingType !== 1){
-        throw new TypeError("The type needs to be one of the following strings: " + validTypes.join(", "));
+        throw new TypeError("The type needs to be one of the following strings: " + validTypes.join(", ") + ".");
     }
 
     if(typeof variable !== type){
         throw new TypeError(`The "${variableName}" needs to be a type "${type}".`)
+    }
+}
+
+export function validateClass(instance, validatorClass, className){
+    if(!(instance instanceof validatorClass)){
+        throw new TypeError("The instance needs to be class " + className + ".");
     }
 }
