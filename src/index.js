@@ -1,5 +1,5 @@
 import Movement from "./models/movement.js";
-import { FinancialControl } from "./services/FinancialControl.js";
+import FinancialControl from "./services/FinancialControl.js";
 
 try {
     const movements = [

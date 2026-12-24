@@ -1,7 +1,7 @@
 import Movement from "../models/movement.js";
 import { validateClass, validateType } from "../utils/utils.js";
 
-export class FinancialControl {
+export default class FinancialControl {
     #numberMovements = 0;
     #movements = [];
 
